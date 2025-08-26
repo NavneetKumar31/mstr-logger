@@ -3,5 +3,34 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
+    "mstr-logger": {
+      "projectType": "library",
+      "root": "projects/mstr-logger",
+      "sourceRoot": "projects/mstr-logger/src",
+      "prefix": "lib",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:ng-packagr",
+          "configurations": {
+            "production": {
+              "tsConfig": "projects/mstr-logger/tsconfig.lib.prod.json"
+            },
+            "development": {
+              "tsConfig": "projects/mstr-logger/tsconfig.lib.json"
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "test": {
+          "builder": "@angular/build:karma",
+          "options": {
+            "tsConfig": "projects/mstr-logger/tsconfig.spec.json"
+          }
+        }
+      }
+    }
+  },
+  "cli": {
+    "analytics": "aa12a66a-7480-4f40-9424-4a5db4ed6fb4"
   }
 }
